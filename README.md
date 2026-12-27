@@ -20,7 +20,7 @@ My model implies a value well below the market price. The market appears to assu
 
 One-page summary: [Jubilant FoodWorks DCF Summary.pdf](Jubilant%20FoodWorks%20DCF%20Summary.pdf)
 
-![DCF valuation summary](images/dcf-summary.png)
+![DCF valuation summary](Previews of the model)
 
 ![Sensitivity table](images/sensitivity.png)
 
