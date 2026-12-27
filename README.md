@@ -20,13 +20,13 @@ My model implies a value well below the market price. The market appears to assu
 
 One-page summary: [Jubilant FoodWorks DCF Summary.pdf](Jubilant%20FoodWorks%20DCF%20Summary.pdf)
 
-![DCF valuation summary]([Previews of the model](https://github.com/yash-khatiwala/jubilant-foodworks-dcf-model/tree/49893c03a70095ed9ae07d469c43b4425351b839/Previews%20of%20the%20model))
+![DCF valuation summary](Previews%20of%20the%20model/dcf-summary.png)
 
 ## What is in the workbook
 
 | Tab | Purpose |
 |---|---|
-| Project Brief | The ten steps of the project |
+| Project Brief | Project overview and the ten modelling steps |
 | Raw Data | FY26 consolidated figures as filed (₹ lakh) plus market data |
 | Historical | Filed statements converted to ₹ crore, reconciled to reported profit before tax, total profit and total assets |
 | Assumptions | Forecast drivers for FY27E to FY36E, each with a written reason |
